@@ -1,9 +1,8 @@
 {
-"version": 2,
-"rewrites": [
-{
-"source": "/:path*",
-"destination": "https://bipa.kemendikdasmen.go.id/:path*"
-}
-]
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://test.mlindonesia.org/:path*"
+    }
+  ]
 }
